@@ -91,7 +91,11 @@
 
   async function loadAlbum() {
     try {
-      const response = await fetch(new URL('memories.json', document.baseURI));
+      // The album previously shipped empty, so bypass browser/CDN caches to ensure
+      // newly committed photo paths are picked up immediately after Pages deploys.
+      const response = await fetch(new URL('memories.json', document.baseURI), {
+        cache: 'no-store'
+      });
       if (!response.ok) {
         throw new Error('Could not load memories.json (HTTP ' + response.status + ').');
       }
@@ -113,7 +117,7 @@
 
   memoryImage.addEventListener('error', function () {
     if (photos[activeIndex]) {
-      albumStatus.textContent = 'Could not load "' + photos[activeIndex].caption + '". Check its file and path in memories.json.';
+      albumStatus.textContent = 'Could not load "' + photos[activeIndex].caption + '". Check its exact filename, capitalization, and path in memories.json.';
     }
   });
 
