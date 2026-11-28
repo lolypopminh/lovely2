@@ -1,3 +1,18 @@
 {
-  "photos": []
+  "photos": [
+    { "src": "photos/015D6D48-3D78-46F5-8851-13C01A1D884C 2.JPG" },
+    { "src": "photos/015D6D48-3D78-46F5-8851-13C01A1D884C.JPG" },
+    { "src": "photos/10B28C78-51F7-48AC-8CF2-60B5E894AE16.JPG" },
+    { "src": "photos/2980E9FF-B552-417D-8681-EA286AE8654D.JPG" },
+    { "src": "photos/45CCBE91-B58B-4FAB-B4A7-FD2BB6C2A020.JPG" },
+    { "src": "photos/4DAFF052-BE03-4B37-B243-548C6AE81CA9.JPG" },
+    { "src": "photos/5CBA9665-6AF5-46B6-9E82-1D4B72C97930.JPG" },
+    { "src": "photos/5F1758A1-8743-4C07-B2D9-5C376402601D.JPG" },
+    { "src": "photos/6EDCCC47-53C3-404E-947B-5F7E3A7E3180.JPG" },
+    { "src": "photos/7EB34C73-5383-4112-A66C-4080EB643C14.JPG" },
+    { "src": "photos/802DB973-8984-4A02-A215-33DB408C1252.JPG" },
+    { "src": "photos/913E427D-B1F0-4EC9-B3EF-00EE10B43B03.JPG" },
+    { "src": "photos/9FDD3A4E-58FD-41E6-B852-3F8BA98999D8.JPG" },
+    { "src": "photos/9FFB4670-19D5-4AA8-A4CE-A038D35EE296.JPG" }
+  ]
 }
